@@ -1,0 +1,82 @@
+html,body{overflow-x:clip}
+.cap .logo,.foot b{display:flex;align-items:center;gap:8px;text-transform:none;white-space:nowrap}
+.cap .logo img,.foot b img{display:block}
+.ft{--i:#252122;--g:#25d572;--y:#f2e144;margin:5rem 0 0;padding:0;text-align:left;font:.9rem/1.6 var(--mono);color:var(--ink)}
+.ft ul{list-style:none;margin:0;padding:0} .ft h2,.ft h3,.ft p{margin:0;text-transform:none}
+.ft-cta{background:var(--g);color:var(--i);text-align:center;padding:5rem 1rem}
+.ft-cta h2{font:700 clamp(2rem,5vw,3.4rem)/1.15 var(--disp);text-transform:uppercase}
+.ft-cta code{display:block;font:600 .8em var(--mono);text-transform:none}
+.ft-btns{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin-top:2rem}
+.ft-btn{display:inline-block;padding:.7rem 1.1rem;background:var(--i);color:#fffdfa;text-decoration:none;font-weight:600;border-radius:999px;outline:1.6px solid var(--i);outline-offset:3px;transition:outline-offset .2s,transform .1s}
+.ft-btn:hover{outline-offset:6px} .ft-btn:active{transform:translateY(1px)}
+.ft-panel .ft-btn{background:var(--ink);color:var(--bg);outline-color:var(--ink)}
+.ft-tick{background:var(--i);color:var(--y);overflow:hidden;white-space:nowrap;padding:.8rem 0;font-weight:600}
+.ft-run{display:flex;width:max-content;animation:ft-run 28s linear infinite}
+.ft-run span{display:flex;align-items:center;gap:3rem;padding-right:3rem}
+.ft-run i{width:10px;height:10px;border-radius:50%;background:var(--g);animation:ft-led 1.6s steps(1) infinite}
+.ft-tick:hover .ft-run{animation-play-state:paused}
+@keyframes ft-run{to{transform:translateX(-50%)}}
+@keyframes ft-led{50%{opacity:.3}}
+.ft-word{display:flex;align-items:center;gap:.6rem;font:700 clamp(3rem,9vw,6.5rem)/1.1 var(--disp);color:var(--ink);margin-left:auto}
+.ft-mark{width:.9em;height:.9em}
+.ft h3{font:600 1.3rem var(--disp);margin-bottom:.4rem}
+.ft-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:2rem}
+.ft a:not(.ft-btn){display:inline;color:var(--ink);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.6px no-repeat;transition:background-size .3s}
+.ft a:not(.ft-btn):hover,.ft a:not(.ft-btn):focus-visible{background-size:100% 1.6px}
+.ft a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.ft-legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-size:.75rem;color:var(--muted)}
+.ft-eyes{transform-box:fill-box;transform-origin:center;animation:ft-blink 5s infinite}
+@keyframes ft-blink{0%,93%,100%{transform:none}96%{transform:scaleY(.1)}}
+.ft-pkt{animation:ft-bob 3s ease-in-out infinite alternate}
+@keyframes ft-bob{to{transform:translate(14px,-16px)}}
+.ft.wait .ft-rise{opacity:0;transform:translateY(40px)}
+.ft-rise{transition:opacity .7s,transform .7s cubic-bezier(.33,1,.68,1)}
+@media (prefers-reduced-motion:reduce){.ft *{animation:none!important;transition:none!important}}
+.ft-rev{position:relative}
+.ft-back{background:#25d572;padding:14px 14px 0}
+.ft-rev.pin{clip-path:inset(0)} .ft-rev.pin .ft-back{position:fixed;left:0;right:0;bottom:0}
+.ft-sheet{position:relative;overflow:hidden;background:var(--bg);border-radius:22px 22px 0 0;padding:1.5rem clamp(1.25rem,4vw,3rem) 0;transform-origin:50% 100%}
+.ft-sheet .ft-word{justify-content:center;margin:0 0 1.25rem;font-size:clamp(2.6rem,6vw,4.5rem)}
+.ft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1.25rem 2rem;max-width:900px;margin:0 auto;text-align:center}
+.ft-grid ul{display:grid;gap:.15rem}
+.ft-sheet .ft-legal{justify-content:center;margin-top:1.25rem;text-align:center}
+.ft-hop{display:block;width:min(300px,70%);margin:.75rem auto 0}
+.ft-sheet .ft-legal{position:absolute;left:clamp(.75rem,2vw,1.5rem);right:clamp(.75rem,2vw,1.5rem);bottom:.75rem;margin:0;flex-wrap:nowrap;align-items:flex-end;justify-content:space-between;pointer-events:none}
+.ft-sheet a.ft-gh{position:absolute;top:1rem;right:clamp(.75rem,2vw,1.5rem);display:grid;place-items:center;width:44px;height:44px;background:none;border-radius:50%;transition:transform .2s}
+.ft-sheet a.ft-gh:hover{transform:translateY(-3px)}
+.ft-tooth{opacity:.22;transition:opacity .18s,filter .18s}
+.ft-tooth.on{opacity:1;filter:drop-shadow(0 0 2px #f2e144)}
+@media (max-width:600px){.ft-hop{width:42%}.ft-sheet .ft-legal{font-size:.65rem}.ft-legal>span{max-width:7rem}.ft-legal>span:last-child{text-align:right}.ft-sheet a.ft-gh{top:.4rem;right:.4rem}}
+*{scrollbar-width:thin;scrollbar-color:#25d572 transparent}
+html.sb{scrollbar-width:none} html.sb::-webkit-scrollbar{display:none}
+.sbar{position:fixed;top:8px;bottom:8px;right:2px;width:18px;z-index:40;touch-action:none}
+.sbar::before{content:"";position:absolute;top:0;bottom:0;left:8px;width:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+.sbar i{position:absolute;top:0;left:3px;width:12px;border:2px solid #252122;border-radius:99px;background:#25d572;box-shadow:0 0 0 1px #f4f0ec;cursor:grab}
+.sbar i::before,.sbar i::after{content:"";position:absolute;left:2px;width:4px;height:4px;border-radius:50%;background:#252122}
+.sbar i::before{top:5px} .sbar i::after{top:12px}
+.sbar.moving i::before,.sbar.moving i::after{background:#f2e144}
+.sbar i:active{cursor:grabbing}
+/* each link is a port: same jack shape as Hop's mouth */
+.ft .ft-rack{--sw:#27464e;--sw-edge:#5d828b;--sw-ink:#f4f0ec;--sw-dim:#cddbde;--hole:#0d0c0c;--cab:#ffd400;--cab-dk:#b89400;--print:#252122;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px 8px;max-width:720px;margin:48px auto 96px;padding:16px;position:relative;z-index:1;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),var(--sw);border:2px solid var(--sw-edge);border-radius:8px;color:var(--sw-ink)}
+.ft .ft-rack li{display:flex;min-width:0}
+.ft .ft-rack .ft-imprint{grid-column:1/-1;align-items:center;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--sw-edge)}
+.ft-imprint span{display:flex;align-items:center;gap:8px;font:700 1.25rem/1 var(--disp)}
+.ft-etch{width:56px;height:56px;filter:drop-shadow(0 -1px 0 rgba(0,0,0,.55)) drop-shadow(0 1px 0 rgba(255,255,255,.55))}
+.ft-etch .cut{fill:#132a30}.ft-etch .lift{fill:#4a727c}
+.ft-imprint small{font-size:.75rem;color:var(--sw-dim)}
+.ft .ft-rack a.ft-port,.ft .ft-rack .ft-port{display:flex;flex:1;min-width:0;flex-direction:column;align-items:center;gap:8px;padding:0;background:none;color:var(--sw-ink);text-align:center}
+.ft .ft-rack a.ft-port:focus-visible{outline:2px solid var(--cab);outline-offset:4px}
+.ft-port b{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:48px;max-width:14ch;font-weight:600;font-size:.8125rem;line-height:16px;text-wrap:balance}
+.ft-port small{font-size:.6875rem;line-height:16px;color:var(--sw-dim);min-height:16px;margin-top:-8px}
+.ft-port .num{display:flex;align-items:center;gap:4px;font-size:.6875rem;line-height:16px;color:var(--sw-dim)}
+.ft-jack{position:relative;width:44px;height:36px;background:var(--hole);border:2px solid var(--sw-edge);border-radius:4px}
+.ft-jack::before{content:"";position:absolute;left:10px;right:10px;top:2px;height:6px;background:repeating-linear-gradient(90deg,var(--sw-edge) 0 1px,transparent 1px 3px)}
+.ft-led{width:8px;height:6px;background:var(--hole)}
+.ft-plug{position:absolute;z-index:2;left:6px;top:4px;width:28px;height:120px;pointer-events:none;opacity:0;visibility:hidden}
+.no-gsap a.ft-port:hover .ft-plug,.no-gsap a.ft-port:focus-visible .ft-plug{opacity:1;visibility:visible}
+@media (max-width:600px){.ft .ft-rack{padding:12px 4px;gap:12px 2px}.ft-port b{font-size:.5625rem;line-height:12px}.ft-port small,.ft-port .num{font-size:.5625rem}.ft-jack{width:36px}.ft-plug{left:2px}}
+.ft .ft-quick{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem 2rem;margin:1rem 0 0}
+.ft .ft-sheet .ft-quick a,.term-pop{display:inline-block;min-height:32px;line-height:32px;padding-block:0}
+.term-pop{padding-inline:12px}
+.fx-term input{min-height:32px}
+@media (max-width:600px){.ft .ft-rack .ft-port b{font-family:var(--disp);font-size:.6875rem;line-height:14px}.ft .ft-rack .ft-port small,.ft .ft-rack .ft-port .num{font-size:.625rem}.ft .ft-rack{margin-inline:-8px}}
