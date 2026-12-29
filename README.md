@@ -64,8 +64,6 @@ Contributions are welcome.
 3. Make and test your changes locally.
 4. Open a pull request describing the behavior changed.
 
-Before submitting, check both pages on a narrow screen, in light and dark themes, and with reduced motion on.
-
 ## Acknowledgments
 
 Thanks to [Claude](https://claude.ai/) for helping build and refine NoShut.
