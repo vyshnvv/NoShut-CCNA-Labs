@@ -1,8 +1,6 @@
-# NoShut
+# NoShut - CCNA Labs
 
-<img src="./assets/27148e93.svg" alt="NoShut frog logo" width="80" height="80">
-
-NoShut is a set of browser-based CCNA labs. You can build a spanning tree topology, troubleshoot faulty networks with IOS-style commands, and open a subnet calculator.
+NoShut is a set of browser-based CCNA labs.
 
 ## Features
 
@@ -24,22 +22,8 @@ NoShut is a set of browser-based CCNA labs. You can build a spanning tree topolo
 
 ### Subnet Calculator
 
-- Opens [Octo](https://octo.vyzz.runs-on.dev/), a separate IPv4 subnet toolkit.
+- [Octo](https://octo.vyzz.runs-on.dev/), a separate IPv4 subnet toolkit.
 
-### Footer Switch
-
-- Five ports link to the labs.
-- Hovering or focusing a live port plugs in a CAT 6 cable.
-
-## Running Locally
-
-There is no build step. Serve the folder with any static server:
-
-```bash
-python -m http.server 5500
-```
-
-Then open `http://localhost:5500/`. GSAP loads from cdnjs and fonts from Google Fonts, so both need a connection.
 
 ## Project Structure
 
