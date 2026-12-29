@@ -2,7 +2,7 @@
 
 NoShut is a set of browser-based CCNA labs.
 
-It's LIVE Its LIVE ! [noshut.vyzz.runs-on.dev](https://noshut.vyzz.runs-on.dev).
+Its LIVE ! [noshut.vyzz.runs-on.dev](https://noshut.vyzz.runs-on.dev).
 
 ## Features
 
